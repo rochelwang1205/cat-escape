@@ -1,0 +1,160 @@
+{
+ "apples": {
+  "museum": "Art Institute of Chicago",
+  "title": "The Basket of Apples",
+  "artist": "Paul Cezanne",
+  "date": "c. 1893",
+  "page": "https://www.artic.edu/artworks/111436",
+  "license": "CC0 (public domain)",
+  "credit": "Helen Birch Bartlett Memorial Collection"
+ },
+ "ball": {
+  "museum": "Musée d’Orsay, Paris",
+  "title": "Le Ballon",
+  "artist": "Félix Vallotton",
+  "date": "1899",
+  "page": "https://www.musee-orsay.fr/fr/oeuvres/le-ballon-8032",
+  "license": "Public domain (artist died more than 70 years ago)",
+  "imageFrom": "Wikimedia Commons"
+ },
+ "bedroom": {
+  "museum": "Art Institute of Chicago",
+  "title": "The Bedroom",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "page": "https://www.artic.edu/artworks/28560",
+  "license": "CC0 (public domain)",
+  "credit": "Helen Birch Bartlett Memorial Collection"
+ },
+ "cat": {
+  "museum": "Art Institute of Chicago",
+  "title": "Asakusa Rice Fields and Torinomachi Festival (Asakusa tanbo Torinomachi mode), from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "page": "https://www.artic.edu/artworks/26534",
+  "license": "CC0 (public domain)",
+  "credit": "Clarence Buckingham Collection",
+  "edited": "Paper margin cropped"
+ },
+ "fireflies": {
+  "museum": "Art Institute of Chicago",
+  "title": "Catching Fireflies",
+  "artist": "Eishosai Choki",
+  "date": "c.1790s",
+  "page": "https://www.artic.edu/artworks/90193",
+  "license": "CC0 (public domain)",
+  "credit": "Kate S. Buckingham Endowment",
+  "edited": "Paper margin cropped"
+ },
+ "fireworks": {
+  "museum": "Art Institute of Chicago",
+  "title": "Fireworks at Ryōgoku  (Ryōgoku  hanabi), from the series One Hundred Famous Views of Edo (Meisho Edo hyakkei)",
+  "artist": "Utagawa Hiroshige",
+  "date": "1858",
+  "page": "https://www.artic.edu/artworks/26522",
+  "license": "CC0 (public domain)",
+  "credit": "Clarence Buckingham Collection",
+  "edited": "Paper margin cropped"
+ },
+ "goldfish": {
+  "museum": "Art Institute of Chicago",
+  "title": "Woman before an Aquarium",
+  "artist": "Henri Matisse",
+  "date": "1921–23",
+  "page": "https://www.artic.edu/artworks/27984",
+  "license": "CC0 (public domain)",
+  "credit": "Helen Birch Bartlett Memorial Collection"
+ },
+ "jatte": {
+  "museum": "Art Institute of Chicago",
+  "title": "A Sunday on La Grande Jatte — 1884",
+  "artist": "Georges Seurat",
+  "date": "1884–86, border added 1888–89",
+  "page": "https://www.artic.edu/artworks/27992",
+  "license": "CC0 (public domain)",
+  "credit": "Helen Birch Bartlett Memorial Collection"
+ },
+ "lilies": {
+  "museum": "Art Institute of Chicago",
+  "title": "Water Lilies",
+  "artist": "Claude Monet",
+  "date": "1906",
+  "page": "https://www.artic.edu/artworks/16568",
+  "license": "CC0 (public domain)",
+  "credit": "Mr. and Mrs. Martin A. Ryerson Collection"
+ },
+ "music": {
+  "museum": "Art Institute of Chicago",
+  "title": "Interior. The Music Room, Strandgade 30",
+  "artist": "Vilhelm Hammershøi",
+  "date": "1907",
+  "page": "https://www.artic.edu/artworks/270002",
+  "license": "CC0 (public domain)",
+  "credit": "Joseph Winterbotham Collection"
+ },
+ "nightlane": {
+  "museum": "Art Institute of Chicago",
+  "title": "Lane Scene at Night",
+  "artist": "John Atkinson Grimshaw",
+  "date": "1872",
+  "page": "https://www.artic.edu/artworks/273331",
+  "license": "CC0 (public domain)",
+  "credit": "The Harry B. and Bessie K. Braude Memorial Endowment Fund; purchased with funds provided by Frances and Edward Blair; European Painting and Sculpture Purchase Fund"
+ },
+ "rainy": {
+  "museum": "Art Institute of Chicago",
+  "title": "Paris Street; Rainy Day",
+  "artist": "Gustave Caillebotte",
+  "date": "1877",
+  "page": "https://www.artic.edu/artworks/20684",
+  "license": "CC0 (public domain)",
+  "credit": "Charles H. and Mary F. S. Worcester Collection"
+ },
+ "red": {
+  "museum": "The State Hermitage Museum, Saint Petersburg",
+  "title": "The Dessert: Harmony in Red (The Red Room)",
+  "artist": "Henri Matisse",
+  "date": "1908",
+  "page": "https://en.wikipedia.org/wiki/The_Dessert:_Harmony_in_Red_(The_Red_Room)",
+  "license": "Public domain (artist died more than 70 years ago)",
+  "imageFrom": "Wikimedia Commons"
+ },
+ "starry": {
+  "museum": "The Museum of Modern Art, New York",
+  "title": "The Starry Night",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "page": "https://www.moma.org/collection/works/79802",
+  "license": "Public domain (artist died more than 70 years ago)",
+  "imageFrom": "Wikimedia Commons"
+ },
+ "tiger": {
+  "museum": "The National Gallery, London",
+  "title": "Surprised!",
+  "artist": "Henri Rousseau",
+  "date": "1891",
+  "page": "https://www.nationalgallery.org.uk/paintings/henri-rousseau-surprised",
+  "license": "Public domain (artist died more than 70 years ago)",
+  "imageFrom": "Wikimedia Commons"
+ },
+ "troika": {
+  "museum": "Art Institute of Chicago",
+  "title": "Painting with Troika",
+  "artist": "Vasily Kandinsky",
+  "date": "January 18, 1911",
+  "page": "https://www.artic.edu/artworks/8983",
+  "license": "CC0 (public domain)",
+  "credit": "Arthur Jerome Eddy Memorial Collection",
+  "edited": "Paper margin cropped"
+ },
+ "wave": {
+  "museum": "Art Institute of Chicago",
+  "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+  "artist": "Katsushika Hokusai",
+  "date": "1830/33",
+  "page": "https://www.artic.edu/artworks/89503",
+  "license": "CC0 (public domain)",
+  "credit": "Clarence Buckingham Collection",
+  "edited": "Paper margin cropped"
+ }
+}
