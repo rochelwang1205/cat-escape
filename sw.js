@@ -1,15 +1,13 @@
 // 離線快取。改動程式或樣式後，把 V 加一；換掉同名的圖片時，把 ART 加一。
-const V = 'cat-1', ART = 'cat-art-1', FONT = 'cat-font', KEEP = [V, ART, FONT];
-const CORE = ['./', 'index.html', 'style.css', 'masks.js', 'data.js', 'meows.js', 'sound.js', 'puzzles.js', 'game.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
-const IMGS = `apples ball ball_none bedroom bedroom_cat cat cat_empty fireflies
- fireworks goldfish goldfish_none i_apple i_bowl i_cat i_chair i_leaf
- i_monkey i_moon i_umbrella jatte lilies music nightlane rainy
- red starry starry_nomoon t_apples t_ball t_bedroom t_cat t_fireflies
- t_fireworks t_goldfish t_jatte t_lilies t_music t_nightlane t_rainy t_red
- t_starry t_tiger t_troika t_wave tiger troika wave`.split(/\s+/).map(i => `img/${i}.webp`);
+const V = 'cat-2', ART = 'cat-art-1', FONT = 'cat-font', KEEP = [V, ART, FONT];
+const CORE = ['./', 'index.html', 'style.css', 'masks.js', 'data.js', 'meows.js', 'sound.js', 'howto.js', 'puzzles.js', 'game.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
+const IMGS = `apples ball ball_none bedroom bedroom_cat cat cat_empty fireworks
+ i_apple i_cat i_chair i_moon jatte lilies rainy starry
+ starry_nomoon t_apples t_ball t_bedroom t_cat t_fireworks t_jatte t_lilies
+ t_rainy t_starry t_tiger t_wave tiger wave`.split(/\s+/).map(i => `img/${i}.webp`);
 
 // 圖片一次全部存好，沒有網路也能玩到最後。少數幾張失敗沒關係，玩到時會再抓
-const saveArt = async () => { const c = await caches.open(ART); await Promise.allSettled(IMGS.map(async u => { if (!await c.match(u)) await c.add(u) })) };
+const saveArt = async () => { const c = await caches.open(ART); for (const r of await c.keys()) if (!IMGS.some(u => r.url.endsWith('/' + u))) await c.delete(r); await Promise.allSettled(IMGS.map(async u => { if (!await c.match(u)) await c.add(u) })) };
 const saveCore = async () => { const c = await caches.open(V); await c.addAll(CORE.map(u => new Request(u, { cache: 'reload' }))) };
 self.addEventListener('install', e => e.waitUntil(Promise.all([saveCore(), saveArt()]).then(() => self.skipWaiting())));
 

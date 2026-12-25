@@ -1,6 +1,6 @@
 // 除了貓叫聲（meows.js），聲音都用 Web Audio 即時算出來。
 const Sound = (() => {
- let ac, out, on = true, timer, soft = 1, cats, turn = 0;
+ let ac, out, on = true, timer, cats, turn = 0;
  const ready = () => { try { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); out = ac.createGain(); out.gain.value = .5; out.connect(ac.destination) } if (ac.state !== 'running') ac.resume(); return true } catch { return false } };
  // 撥弦：三角波加一點泛音，快速起音、慢慢消失
  const pluck = (midi, at = 0, vol = .3, len = 1.1, type = 'triangle') => {
@@ -18,10 +18,7 @@ const Sound = (() => {
   // 四聲輪流，才不會每次都一樣
   meow: async () => { if (!on || !ready()) return; try { cats ??= Promise.all(MEOWS.map(m => ac.decodeAudioData(Uint8Array.from(atob(m), c => c.charCodeAt(0)).buffer))); const list = await cats, s = ac.createBufferSource(), g = ac.createGain(); s.buffer = list[turn++ % list.length]; g.gain.value = .55; s.connect(g).connect(out); s.start() } catch { cats = null } },
   bell: () => [93, 98].forEach((n, i) => pluck(n, i * .12, .12, 1.4, 'sine')),
-  boom: () => { hiss(1.2, .8, 500); hiss(.8, .25, 4000) }, splash: () => hiss(.6, .4, 1600),
   // 背景音樂：很慢、很小聲的五聲音階，換畫面也不會中斷
-  music() { if (timer || !on) return; let at = 4; timer = setInterval(() => { if (document.hidden || Math.random() < .3) return; at = Math.max(0, Math.min(scale.length - 1, at + Math.floor(Math.random() * 5) - 2)); pluck(scale[at], 0, .07 * soft, 2.6); if (Math.random() < .25) pluck(scale[Math.max(0, at - 4)], .02, .05 * soft, 3) }, 1100) },
-  // 要聽旋律的關卡把背景音樂調小
-  quiet(q) { soft = q ? .3 : 1 }
+  music() { if (timer || !on) return; let at = 4; timer = setInterval(() => { if (document.hidden || Math.random() < .3) return; at = Math.max(0, Math.min(scale.length - 1, at + Math.floor(Math.random() * 5) - 2)); pluck(scale[at], 0, .07, 2.6); if (Math.random() < .25) pluck(scale[Math.max(0, at - 4)], .02, .05, 3) }, 1100) }
  };
 })();

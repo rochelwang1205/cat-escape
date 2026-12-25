@@ -1,7 +1,7 @@
 {
  "name": "貓從畫裡跑掉了",
  "short_name": "貓跑掉了",
- "description": "在十七幅名畫裡找一隻白貓的解謎遊戲",
+ "description": "在八幅名畫裡找一隻白貓的解謎遊戲",
  "lang": "zh-Hant",
  "start_url": "./index.html",
  "scope": "./",
